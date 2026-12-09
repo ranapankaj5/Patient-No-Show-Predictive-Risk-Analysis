@@ -58,7 +58,7 @@ Patient-No-Show-Predictive-and-Risk-Analysis/
 
 ## How to Run
 
-1. Create a PostgreSQL database named `Patient_NoShow_Analysis` in pgAdmin 4.
+1. Create a PostgreSQL database named `Patient No Show Analysis` in pgAdmin 4.
 2. Open Query Tool for that database.
 3. Run the scripts in numerical order from the `SQL` folder.
 4. Run `02_Generate_150K_Dataset.sql` only once on an empty table. If rerunning from scratch, drop and recreate the table first.
@@ -79,8 +79,3 @@ The analysis can help healthcare operations teams:
 - Prioritise outreach and rescheduling workflows.
 
 These are potential operational actions; their impact would need to be measured using real-world data.
-
-## Author
-
-Pankaj Rana  
-GitHub: https://github.com/ranapankaj5
