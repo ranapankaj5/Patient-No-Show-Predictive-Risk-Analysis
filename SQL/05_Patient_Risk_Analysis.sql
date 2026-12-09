@@ -1,6 +1,3 @@
--- Patient-level summary and predefined cohort contribution.
--- The cohort definition is part of the synthetic data-generation scenario.
-
 WITH patient_risk AS (
     SELECT
         patient_id,
