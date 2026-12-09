@@ -1,7 +1,3 @@
--- Project: Patient No-Show Predictive & Risk Analysis
--- Database: Patient_NoShow_Analysis
--- Run this after creating the database in pgAdmin 4.
-
 CREATE TABLE IF NOT EXISTS appointments (
     appointment_id BIGINT PRIMARY KEY,
     patient_id INT NOT NULL,
@@ -15,5 +11,4 @@ CREATE TABLE IF NOT EXISTS appointments (
     lead_days INT,
     patient_age INT,
     gender VARCHAR(10),
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
