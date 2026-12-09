@@ -1,5 +1,3 @@
--- Basic data quality and volume checks.
-
 SELECT
     COUNT(*) AS total_records,
     COUNT(DISTINCT appointment_id) AS unique_appointments,
