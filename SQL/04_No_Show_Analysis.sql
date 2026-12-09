@@ -1,8 +1,3 @@
--- Reproducible synthetic outcome assignment.
--- This creates a predefined cohort pattern for demonstrating the CV target:
--- patient IDs 1-6000 are assigned a higher no-show probability.
--- This is a rule-based synthetic scenario, not a trained prediction model.
-
 UPDATE appointments
 SET appointment_status =
     CASE
@@ -63,4 +58,4 @@ SELECT
 FROM appointments
 GROUP BY appointment_day, time_slot, visit_type
 ORDER BY no_show_rate DESC
-LIMIT 15;
+LIMIT 10;
